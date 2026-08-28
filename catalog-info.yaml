@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: bulk-import-1787918135219-754402
+  annotations:
+    github.com/project-slug: dom-aug-org/bulk-import-1787918135219-754402
+spec:
+  type: other
+  lifecycle: unknown
+  owner: user:default/dom-aug
